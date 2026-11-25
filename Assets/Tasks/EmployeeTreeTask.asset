@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cc84208719944443bdc7e68d4a81041, type: 3}
+  m_Name: EmployeeTreeTask
+  m_EditorClassIdentifier: Assembly-CSharp::Environment.Tasks.EmployeeTreeTask
+  source: {fileID: 11400000, guid: 578e5b018b10dcd419d7e1a92a9edbb3, type: 2}
+  rangeStart: 2234-08-09T22:00:00
+  rangeEnd: 2234-08-09T23:00:00

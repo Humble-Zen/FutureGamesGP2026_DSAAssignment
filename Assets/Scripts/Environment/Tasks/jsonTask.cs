@@ -1,4 +1,3 @@
-using TMPro.EditorUtilities;
 using UnityEngine;
 
 namespace Environment.Tasks {
@@ -9,15 +8,23 @@ namespace Environment.Tasks {
         public employeeData[] employees;
 
         public override void Execute() {
-            if (!jsonFile) {
+            if(!jsonFile) {
                 Debug.LogError("jsonTask: json file not set");
                 return;
             }
 
-            employees = JsonUtility.FromJson<employeeArray>(jsonFile.text).employees;
-
-            for (int i = 0; i < employees.Length; i++) {
-                Debug.Log("Employee inserted: " + employees[i].name);
+            employees = JsonUtility.FromJson<employeeArray>(jsonFile.text).Employees;
+            Debug.Log("jsonTask executing, id: " + GetEntityId());
+            for(int i = 0; i < employees.Length; i++) {
+                Debug.Log
+                    (
+                        "Employee Detail\n" +
+                        "Name: " + employees[i].Name + "\n" +
+                        "Employee ID: " + employees[i].EmployeeId + "\n" +
+                        "Clearance Level: " + employees[i].HasEngineRoomClearance + "\n" +
+                        "Last Entrance: " + employees[i].LastEntranceInEngineRoom + "\n" +
+                        "Last Exit: " + employees[i].LastExitFromEngineRoom
+                    );
             }
         }
     }

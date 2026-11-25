@@ -6,20 +6,22 @@ using UnityEngine;
 namespace Environment {
     [Serializable]
     public class employeeData {
-        public string name;
-        public string department;
-        public string latestEntry;
+        public string Name;
+        public int EmployeeId;
+        public bool HasEngineRoomClearance;
+        public string LastEntranceInEngineRoom;
+        public string LastExitFromEngineRoom;
     }
 
     [Serializable]
     public class employeeArray {
-        public employeeData[] employees;
+        public employeeData[] Employees;
     }
+
     public class Computer : MonoBehaviour, IInteractable {
         [SerializeField]
         private List<Task> tasks = new List<Task>();
         private IntQueue taskQueue = new IntQueue();
-        private employeeData[] employees = null;
 
         private void Start() {
             for(int i = 0; i < tasks.Count; i++) {
@@ -34,16 +36,7 @@ namespace Environment {
             }
 
             int nextIndex = taskQueue.dequeue();
-            Task task = tasks[nextIndex];
-            task.Execute();
-
-            if(task is jsonTask json) {
-                employees = new employeeData[json.employees.Length];
-
-                for(int i = 0; i < employees.Length; i++) {
-                    employees[i] = json.employees[i];
-                }
-            }
+            tasks[nextIndex].Execute();
         }
     }
 }

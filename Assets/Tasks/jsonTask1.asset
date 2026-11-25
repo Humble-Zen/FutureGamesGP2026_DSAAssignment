@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 53ad68c6da6e2a64fa8342ec32750d48, type: 3}
   m_Name: jsonTask1
   m_EditorClassIdentifier: Assembly-CSharp::Environment.Tasks.jsonTask
-  jsonFile: {fileID: 4900000, guid: f7c9ca08d531feb42abba3291e1564a4, type: 3}
+  jsonFile: {fileID: 4900000, guid: fffcb613b00c12941ae973e9603992a3, type: 3}
   employees: []
