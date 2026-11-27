@@ -83,6 +83,12 @@ namespace Environment.Tasks {
             if(n.Entrance > to) {
                 return false;
             }
+            if(n.Exit < from) {
+                return false;
+            }
+            if(n.Exit > to) {
+                return false;
+            }
             return true;
         }
 
