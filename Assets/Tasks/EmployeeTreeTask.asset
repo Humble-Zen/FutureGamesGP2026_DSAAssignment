@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: EmployeeTreeTask
   m_EditorClassIdentifier: Assembly-CSharp::Environment.Tasks.EmployeeTreeTask
   source: {fileID: 11400000, guid: 578e5b018b10dcd419d7e1a92a9edbb3, type: 2}
-  rangeStart: 2234-08-09T22:00:00
-  rangeEnd: 2234-08-09T23:00:00
+  rangeStart: 1970-01-01T00:00:00
+  rangeEnd: 1970-01-01T00:00:00
